@@ -1,0 +1,30 @@
+runes:
+  enabled: true
+  max-runes-per-item: 3
+
+  rules:
+    force:
+      allowed: ["sword", "axe"]
+      max-level: 2
+    tank:
+      allowed: ["helmet", "chestplate", "leggings", "boots"]
+      max-level: 2
+    speed:
+      allowed: ["boots"]
+      max-level: 1
+    crit:
+      allowed: ["sword", "axe"]
+      max-level: 1
+
+  messages:
+    applied: "§aRune appliquée sur §e{item}§a !"
+    invalid-target: "§cTu ne peux pas appliquer cette rune sur cet item."
+    full: "§cCet item a déjà le maximum de runes."
+
+runeforge:
+  title: "§r§6RuneForge"
+  # Use TYPE_CHEST (27) for maximum compatibility; you can change to DOUBLE_CHEST in code later if you want.
+  slots:
+    rune: 11
+    item: 15
+    result: 13
